@@ -1,14 +1,14 @@
 # Conventional Commits
 
-Formato: `tipo(escopo opcional): descrição no imperativo`
+Formato: `<type>(<scope>): <description>` — minúsculo, em inglês, imperativo.
 
 ```
-feat(checkout): adiciona validação de cupom
-fix(auth): corrige refresh de token expirado
-refactor(lib): extrai cn() para utils
+feat(checkout): add coupon validation
+fix(auth): refresh expired token before retry
+refactor(lib): extract cn() into utils
 ```
 
-## Tipos
+## Type
 
 - `feat` — nova funcionalidade
 - `fix` — correção de bug
@@ -18,11 +18,18 @@ refactor(lib): extrai cn() para utils
 - `docs` — documentação
 - `chore` — build, deps, config, tooling
 - `perf` — melhoria de performance
+- `build` / `ci` — empacotamento e pipeline
 
 ## Regras
 
-- Descrição no imperativo, minúscula, sem ponto final: "adiciona", não "adicionado" nem "adiciona.".
-- Um commit, uma intenção. Não misture refactor com feature.
-- Escopo é o módulo/feature afetado; omita se for amplo demais.
+- **Tudo minúsculo** — type, scope e description. Nem a primeira palavra da description leva maiúscula. Exceção: issue key e nomes próprios/acrônimos inevitáveis.
+- **Em inglês**, no imperativo: "add", "fix", "update" — não "added"/"fixed".
+- **Escopo obrigatório e único** (a área afetada). Omita só se a mudança for ampla demais para um escopo honesto; nunca combine escopos com vírgula.
+- **≤72 caracteres** no subject, incluindo prefixo de issue key se houver.
+- **Sem ponto final.**
+- **Uma intenção por commit.** Não misture refactor com feature.
 - Corpo (opcional) explica o **porquê**, não o que o diff já mostra.
-- Breaking change: marque com `!` após o escopo (`feat(api)!: ...`) e detalhe no corpo.
+- Breaking change: `!` após o escopo (`feat(api)!: ...`) e detalhe no corpo.
+- **Proibido:** `Co-authored-by` trailer, rodapé "Generated with ...", emoji ou menção a IA/Cursor/Claude/Copilot/IDE.
+
+O fluxo de commit está na skill `git-commit`; o de PR, na skill `create-pr`.

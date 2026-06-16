@@ -44,8 +44,8 @@ src/
 
 ## Fluxo de trabalho
 
-- **Commits:** use `/git-commit` (Conventional Commits).
-- **Pull requests:** use `/create-pr`.
+- **Commits:** skill `git-commit` (Conventional Commits, lowercase em inglês, escopo obrigatório, sem co-author/IA).
+- **Pull requests:** skill `create-pr` (título Conventional Commits, corpo Summary + Test plan em inglês, sem reviewers/draft/IA).
 - **Revisão:** use `/code-review` antes de abrir PR; o subagent `code-reviewer` cobre correção + convenções.
 - **Testes:** o subagent `test-runner` roda Vitest/Playwright e reporta.
 - **Bugs:** o subagent `debugger` faz debugging sistemático antes de propor correção.

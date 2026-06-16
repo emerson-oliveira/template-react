@@ -23,9 +23,9 @@ cp -r template-react/.claude seu-projeto/
 ```
 .claude/
 ├── rules/        # convenções carregadas como contexto (TS, React, estilo, naming, commits)
-├── skills/       # capacidades invocáveis (new-component, shadcn, design-review)
+├── skills/       # capacidades invocáveis (git-commit, create-pr, new-component, shadcn, design-review)
 ├── agents/       # subagents (code-reviewer, test-runner, debugger)
-└── commands/     # slash-commands (git-commit, create-pr, code-review)
+└── commands/     # slash-commands (code-review)
 ```
 
 - **rules/** declaram como o código deve ser escrito. O `CLAUDE.md` aponta para elas.
